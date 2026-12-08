@@ -1,0 +1,20 @@
+{
+  "name": "lbparticles",
+  "package": "lbparticles",
+  "version": "1.0.0",
+  "title": "مكتبة lbparticles — مكتبة lbparticles للغة APL للغة APL",
+  "description": "مكتبة lbparticles للغة APL. كلمات عربية للغة APL تلف حزمة lbparticles.",
+  "entry": "lbparticles_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lbparticles"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lbparticles"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lbparticles"
+}
