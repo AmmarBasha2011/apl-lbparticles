@@ -3,7 +3,7 @@
  "package": "lbparticles",
  "version": "1.0.0",
  "title": "مكتبة lbparticles للغة APL",
- "description": "مكتبة lbparticles للغة APL. كلمات عربية للغة APL تلف حزمة lbparticles.",
+ "description": "حسابات جسيمات الفيزياء الفلكية بأسماء عربية: الزمن والحرارة المدارية.",
  "entry": "lbparticles_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
